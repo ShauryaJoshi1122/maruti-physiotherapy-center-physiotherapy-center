@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Maruti Physiotherapy Center│Physiotherapy Center in Rajkot</title>
+  <meta name="description" content="Maruti Physiotherapy Center in Rajkot - Restore movement, reclaim your life. Book appointment for manual therapy, sports rehabilitation, posture correction, and more.">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Maruti Physiotherapy Center | Physiotherapy Center in Rajkot">
+  <meta property="og:description" content="Restore movement, reclaim your life. Professional physiotherapy services in Rajkot with 4.9★ rating.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maruti-physiotherapy.com">
+  <meta property="og:image" content="https://maruti-physiotherapy.com/assets/og-image.jpg">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN with design tokens configuration -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#1F2937',
+          secondary: '#64748B',
+          accent: '#EF4444',
+          surface: '#F8FAFC',
+          ink: '#0F172A',
+        },
+        fontFamily: {
+          heading: ['Outfit', 'sans-serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif'],
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ========================= SHARED STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Icon -->
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+          <circle cx="8.5" cy="8.5" r="1.5"/>
+          <polyline points="21 15 16 10 5 21"/>
+        </svg>
+        <h1 class="text-xl font-semibold tracking-tight font-heading text-primary">
+          Maruti Physiotherapy Center│Physiotherapy Center in Rajkot
+        </h1>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-secondary hover:text-primary transition-colors font-medium">Home</a>
+        <a href="about.html" class="relative text-secondary hover:text-primary transition-colors font-medium">About</a>
+        <a href="services.html" class="relative text-secondary hover:text-primary transition-colors font-medium">Services</a>
+        <a href="reviews.html" class="relative text-secondary hover:text-primary transition-colors font-medium">Reviews</a>
+        <a href="contact.html" class="relative text-secondary hover:text-primary transition-colors font-medium">Contact</a>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:096649 48248" class="inline-flex items-center gap-2 rounded-full border border-accent bg-accent px-4 py-2.5 text-sm font-medium text-white hover:bg-primary/90 transition-colors">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.33A8 8 0 0 0 22 16.92z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 rounded-lg border border-secondary px-4 py-2.5 text-sm font-medium text-secondary hover:bg-primary/5 transition-colors">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div id="mobileDrawer" class="fixed inset-0 z-40 hidden bg-white transform translate-x-full sm:translate-x-0 transition-transform duration-300">
+    <div class="flex flex-col h-full p-6 pt-16">
+      <button id="mobileMenuBtn" class="absolute top-4 right-4 p-2 rounded-lg hover:bg-slate-100" aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <nav class="flex flex-col gap-6">
+        <a href="index.html" class="font-medium text-primary hover:text-accent transition-colors">Home</a>
+        <a href="about.html" class="font-medium text-primary hover:text-accent transition-colors">About</a>
+        <a href="services.html" class="font-medium text-primary hover:text-accent transition-colors">Services</a>
+        <a href="reviews.html" class="font-medium text-primary hover:text-accent transition-colors">Reviews</a>
+        <a href="contact.html" class="font-medium text-primary hover:text-accent transition-colors">Contact</a>
+      </nav>
+      <div class="mt-auto pt-6 border-t border-slate-100">
+        <a href="tel:096649 48248" class="inline-flex items-center gap-2 rounded-full border border-accent bg-accent px-4 py-2.5 text-sm font-medium text-white">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.33A8 8 0 0 0 22 16.92z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 rounded-lg border border-secondary px-4 py-2.5 text-sm font-medium text-secondary hover:bg-primary/5 transition-colors mt-3">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= HERO SECTION ========================= -->
+  <section class="pt-32 md:pt-48 pb-24 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <!-- Hero Content -->
+        <div>
+          <p class="text-sm font-medium uppercase tracking-wider text-secondary mb-4">Restore Movement, Reclaim Your Life</p>
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight font-heading text-primary mb-6">
+            Physiotherapy Center in Rajkot
+          </h1>
+          <p class="text-lg md:text-xl text-secondary mb-8 max-w-lg">
+            Professional physiotherapy services dedicated to helping you recover, rebuild, and move pain-free. Our expert team provides personalized care using evidence-based techniques.
+          </p>
+          <div class="space-x-4">
+            <!-- Click-to-Call CTA -->
+            <a href="tel:096649 48248" class="inline-flex items-center gap-2 rounded-full border border-accent bg-accent px-6 py-3 text-lg font-medium text-white hover:bg-primary/90 transition-colors">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.33A8 8 0 0 0 22 16.92z"/>
+              </svg>
+              Book Appointment
+            </a>
+            <!-- WhatsApp CTA -->
+            <a href="https://wa.me/919664948248" class="inline-flex items-center gap-2 rounded-lg border border-secondary px-6 py-3 text-lg font-medium text-secondary hover:bg-primary/5 transition-colors">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5l-5-5-5 5v-6z"/>
+              </svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Trust Pill / Rating -->
+        <div class="lg:mt-0 pt-8 border-t border-slate-100">
+          <div class="flex items-center gap-3">
+            <div class="flex items-center gap-1.5">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="yellow-500" aria-hidden="true">
+                <polygon points="12 2 15 8 22 9 20 15 16 22 12 18 9 22 5 19 2 15 8 12 2"/>
+              </svg>
+              <span class="text-xl font-bold text-primary">4.9</span>
+            </div>
+            <p class="text-sm text-secondary">
+              <span class="font-medium">397</span> Google Reviews
+            </p>
+          </div>
+          <p class="text-xs text-slate-500 mt-1 quick-response">
+            Quick response | Same-day appointments available
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TRUST BAR ========================= -->
+  <section class="py-12 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto">
+        <div class="flex items-center gap-3 p-4 rounded-lg border border-slate-100">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+          <div>
+            <p class="text-sm font-medium text-primary">Gujarat, Rajkot</p>
+            <p class="text-xs text-slate-500">SF 22 Suvarna Bhoomi Complex</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 p-4 rounded-lg border border-slate-100">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+          <div>
+            <p class="text-sm font-medium text-primary">Mon - Sat</p>
+            <p class="text-xs text-slate-500">By Appointment</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 p-4 rounded-lg border border-slate-100">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          <div>
+            <p class="text-sm font-medium text-primary">Quick Response</p>
+            <p class="text-xs text-slate-500">We reply within hours</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 p-4 rounded-lg border border-slate-100">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14 2 4"/>
+          </svg>
+          <div>
+            <p class="text-sm font-medium text-primary">397 Reviews</p>
+            <p class="text-xs text-slate-500">Trusted by community</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TOP SERVICES OVERVIEW ========================= -->
+  <section class="py-24 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <p class="text-sm font-medium uppercase tracking-wider text-secondary mb-4">Our Services</p>
+        <h2 class="text-4xl md:text-5xl font-bold leading-tight font-heading text-primary">
+          What We Offer
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Service Cards (Top 4) -->
+        <div class="group rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center mb-5">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <line x1="9" y1="22" x2="9" y1="12"/>
+              <line x1="15" y1="22" x2="15" y1="12"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-primary mb-2">Manual Therapy</h3>
+          <p class="text-sm text-secondary line-clamp-2">Hands-on techniques to reduce pain and improve joint mobility.</p>
+          <a href="services.html" class="text-xs font-medium text-accent mt-3 hover:underline transition-colors">Learn More →</a>
+        </div>
+        <div class="group rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center mb-5">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="2 12 12 2 22 12"/>
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-primary mb-2">Sports Rehabilitation</h3>
+          <p class="text-sm text-secondary line-clamp-2">Targeted recovery programs for athletes and active individuals.</p>
+          <a href="services.html" class="text-xs font-medium text-accent mt-3 hover:underline transition-colors">Learn More →</a>
+        </div>
+        <div class="group rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center mb-5">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+              <rect x="2" y="6" width="20" height="14" rx="2" ry="2"/>
+              <line x1="6" y1="6" x2="6.01" y2="6"/>
+              <line x1="10" y1="6" x2="10.01" y2="6"/>
+              <line x1="14" y1="6" x2="14.01" y2="6"/>
+              <line x1="18" y1="6" x2="18.01" y2="6"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-primary mb-2">Posture Correction</h3>
+          <p class="text-sm text-secondary line-clamp-2">Ergonomic assessment and corrective exercises for daily posture.</p>
+          <a href="services.html" class="text-xs font-medium text-accent mt-3 hover:underline transition-colors">Learn More →</a>
+        </div>
+        <div class="group rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="h-12 w-12 rounded-lg bg-primary/10 flex items-center justify-center mb-5">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+              <path d="M10 13L5 7l5-5 5 5-5 5z"/>
+              <line x1="12" y1="3" x2="12" y2="15"/>
+              <line x1="18" y1="3" x2="18" y2="15"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-primary mb-2">Electrotherapy</h3>
+          <p class="text-sm text-secondary line-clamp-2">Use of electrical stimulation to accelerate tissue healing.</p>
+          <a href="services.html" class="text-xs font-medium text-accent mt-3 hover:underline transition-colors">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= WHY CHOOSE US ========================= -->
+  <section class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <!-- Why Choose Us Pillars -->
+        <div>
+          <p class="text-sm font-medium uppercase tracking-wider text-secondary mb-4">Why Choose Us</p>
+          <h2 class="text-4xl md:text-5xl font-bold leading-tight font-heading text-primary">
+            Excellence in Care
+          </h2>
+          <p class="text-secondary mb-8 max-w-lg">
+            Dedicated physiotherapy center committed to restoring your mobility and improving your quality of life through personalized treatment plans.
+          </p>
+          <div space-x-4>
+            <!-- Pillar 1 -->
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <div>
+                <p class="font-medium text-primary">Expert Therapists</p>
+                <p class="text-xs text-slate-500">Certified professionals with years of experience</p>
+              </div>
+            </div>
+            <!-- Pillar 2 -->
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <div>
+                <p class="font-medium text-primary">Personalized Plans</p>
+                <p class="text-xs text-slate-500">Tailored treatment for your specific needs</p>
+              </div>
+            </div>
+            <!-- Pillar 3 -->
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="accent" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <div>
+                <p class="font-medium text-primary">Modern Facility</p>
+                <p class="text-xs text-slate-500">State-of-the-art equipment and environment</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Image placeholder -->
+        <div class="relative">
+          <div class="h-[400px] w-full rounded-2xl bg-secondary/20 overflow-hidden">
+            <svg class="absolute inset-0 w-full h-full bg-secondary/30" aria-hidden="true">
+              <rect width="100%" height="100%" rx="20" fill="none"/>
+            </svg>
+            <div class="absolute inset-0 flex items-center justify-center text-center text-secondary">
+              Clinic Interior
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CUSTOMER REVIEWS HIGHLIGHTS ========================= -->
+  <section class="py-24 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <p class="text-sm font-medium uppercase tracking-wider text-secondary mb-4">Customer Reviews</p>
+        <h2 class="text-4xl md:text-5xl font-bold leading-tight font-heading text-primary">
+          What Patients Say
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Review Card 1 -->
+        <div class="rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="flex items-center gap-3 mb-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="yellow-500" aria-hidden="true">
+              <polygon points="12 2 15 8 22 9 20 15 16 22 12 18 9 22 5 19 2 15 8 12 2"/>
+            </svg>
+            <span class="text-sm font-medium">Verified Patient</span>
+          </div>
+          <p class="text-secondary mb-3 line-clamp-2">"Excellent physiotherapy center! The therapists are highly skilled and truly care about patient recovery. I saw significant improvement in my shoulder mobility after just a few sessions."</p>
+          <div class="flex items-center gap-2">
+            <span class="text-xl font-bold text-primary">4.9</span>
+            <span class="text-xs text-slate-400">•</span>
+            <span class="text-xs text-slate-500">397 reviews</span>
+          </div>
+        </div>
+        <!-- Review Card 2 -->
+        <div class="rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="flex items-center gap-3 mb-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="yellow-500" aria-hidden="true">
+              <polygon points="12 2 15 8 22 9 20 15 16 22 12 18 9 22 5 19 2 15 8 12 2"/>
+            </svg>
+            <span class="text-sm font-medium">Verified Patient</span>
+          </div>
+          <p class="text-secondary mb-3 line-clamp-2">"Sports rehabilitation helped me return to cricket after my injury. The targeted exercises and electrotherapy sessions accelerated my recovery significantly. Highly recommended for athletes."</p>
+          <div class="flex items-center gap-2">
+            <span class="text-xl font-bold text-primary">4.9</span>
+            <span class="text-xs text-slate-400">•</span>
+            <span class="text-xs text-slate-500">397 reviews</span>
+          </div>
+        </div>
+        <!-- Review Card 3 -->
+        <div class="rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="flex items-center gap-3 mb-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="yellow-500" aria-hidden="true">
+              <polygon points="12 2 15 8 22 9 20 15 16 22 12 18 9 22 5 19 2 15 8 12 2"/>
+            </svg>
+            <span class="text-sm font-medium">Verified Patient</span>
+          </div>
+          <p class="text-secondary mb-3 line-clamp-2">"Posture correction program transformed my work-from-home setup. The ergonomic advice and exercises have eliminated my chronic neck pain. Thank you Maruti Physiotherapy!"</p>
+          <div class="flex items-center gap-2">
+            <span class="text-xl font-bold text-primary">4.9</span>
+            <span class="text-xs text-slate-400">•</span>
+            <span class="text-xs text-slate-500">397 reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= STRONG CTA BANNER ========================= -->
+  <section class="py-16 bg-primary text-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center">
+        <p class="text-sm font-medium uppercase tracking-wider mb-3">Ready to Start Your Recovery?</p>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+          Book Your Appointment Today
+        </h2>
+        <div class="space-y-4 max-w-md mx-auto">
+          <a href="tel:096649 48248" class="inline-flex items-center gap-2 rounded-full border border-white bg-white px-8 py-3 text-lg font-medium text-primary hover:bg-opacity-90 transition-colors">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.33A8 8 0 0 0 22 16.92z"/>
+            </svg>
+            Call Now
+          </a>
+          <a href="contact.html" class="inline-flex items-center gap-2 rounded-lg border border-white px-8 py-3 text-lg font-medium text-white hover:bg-opacity-90 transition-colors">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5l-5-5-5 5v-6z"/>
+            </svg>
+            Book via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= SHARED FOOTER ========================= -->
+  <footer class="bg-primary text-white border-t border-secondary/20">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
+        <!-- Brand -->
+        <div class="col-span-2 lg:col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <!-- Inline SVG Brand Mark -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <polyline points="21 15 16 10 5 21"/>
+            </svg>
+            <span class="text-xl font-semibold font-heading text-surface">Maruti Physiotherapy Center</span>
+          </div>
+          <p class="text-slate-300 text-sm max-w-xs">
+            Restore movement, reclaim your life. Professional physiotherapy services in Rajkot since 2019.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="font-medium text-surface mb-4">Quick Links</h3>
+          <nav class="space-y-2">
+            <a href="index.html" class="text-slate-300 hover:text-white transition-colors">Home</a>
+            <a href="about.html" class="text-slate-300 hover:text-white transition-colors">About</a>
+            <a href="services.html" class="text-slate-300 hover:text-white transition-colors">Services</a>
+            <a href="reviews.html" class="text-slate-300 hover:text-white transition-colors">Reviews</a>
+            <a href="contact.html" class="text-slate-300 hover:text-white transition-colors">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Address & Contact -->
+        <div>
+          <h3 class="font-medium text-surface mb-4">Contact Us</h3>
+          <p class="text-slate-300 text-sm mb-2 flex items-center gap-1">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.33A8 8 0 0 0 22 16.92z"/>
+            </svg>
+            SF 22 Suvarna Bhoomi Complex, NR Speedwell Party Plot Chowk, Ambika Township Main Road, Gujarat 360005
+          </p>
+          <p class="text-slate-300 text-sm mb-2 flex items-center gap-1">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <a href="tel:096649 48248" class="text-slate-300 hover:text-white transition-colors">096649 48248</a>
+          </p>
+          <p class="text-slate-300 text-sm">
+            Mon - Sat: By Appointment
+          </p>
+        </div>
+
+        <!-- Social -->
+        <div>
+          <h3 class="font-medium text-surface mb-4">Follow Us</h3>
+          <p class="text-slate-400 text-xs">
+            Information displayed on this website is for informational purposes only.
+          </p>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="pt-8 border-t border-secondary/20 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-slate-300 text-sm">
+          &copy; 2024 Maruti Physiotherapy Center. All rights reserved.
+        </p>
+        <nav class="flex gap-6">
+          <a href="index.html" class="text-slate-300 hover:text-white transition-colors">Home</a>
+          <a href="about.html" class="text-slate-300 hover:text-white transition-colors">About</a>
+          <a href="services.html" class="text-slate-300 hover:text-white transition-colors">Services</a>
+          <a href="reviews.html" class="text-slate-300 hover:text-white transition-colors">Reviews</a>
+          <a href="contact.html" class="text-slate-300 hover:text-white transition-colors">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= FLOATING WHATSAPP BUTTON ========================= -->
+  <a href="https://wa.me/919664948248" class="fixed bottom-6 right-6 z-50 rounded-full bg-accent p-3 hover:bg-primary/90 transition-colors shadow-lg shadow-slate-900/5" aria-label="WhatsApp us">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="white" aria-hidden="true">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+      <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5l-5-5-5 5v-6z"/>
+    </svg>
+  </a>
+
+  <!-- ========================= SHARED JAVASCRIPT ========================= -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+
+    if (mobileMenuBtn && mobileDrawer) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('-translate-x-full');
+      });
+    }
+
+    // Close mobile drawer on nav link click
+    const mobileNavLinks = mobileDrawer?.querySelectorAll('nav a');
+    if (mobileNavLinks) {
+      mobileNavLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          if (mobileDrawer) {
+            mobileDrawer.classList.add('-translate-x-full');
+          }
+        });
+      });
+    }
+
+    // IntersectionObserver for scroll reveal
+    const revealElements = document.querySelectorAll('.reveal');
+    
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    });
+
+    // Initialize elements with inline styles for visibility
+    document.addEventListener('DOMContentLoaded', () => {
+      revealElements.forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'translateY(0)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        revealObserver.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>

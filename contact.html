@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Maruti Physiotherapy Center│Physiotherapy Center in Rajkot</title>
+  <meta name="description" content="Contact Maruti Physiotherapy Center in Rajkot. Book an appointment for manual therapy, sports rehabilitation, posture correction, electrotherapy, pediatric physiotherapy, or geriatric care. Call 096649 48248 or WhatsApp 919664948248.">
+  <!-- Open Graph meta tags -->
+  <meta property="og:title" content="Contact & Booking | Maruti Physiotherapy Center">
+  <meta property="og:description" content="Contact Maruti Physiotherapy Center in Rajkot. Book an appointment for manual therapy, sports rehabilitation, posture correction, electrotherapy, pediatric physiotherapy, or geriatric care.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maruti-physiotherapy.com/contact.html">
+  <meta property="og:image" content="https://maruti-physiotherapy.com/images/logo.png">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- TailwindCDN with shared config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#1F2937',
+          secondary: '#64748B',
+          accent: '#EF4444',
+          surface: '#F8FAFC',
+          ink: '#0F172A',
+        },
+        fontFamily: {
+          heading: ['Outfit', 'sans-serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif'],
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden bg-slate-50 text-slate-900">
+
+  <!-- ============================= STICKY HEADER ============================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Icon -->
+        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+          <path d="M2 17l10 5 10-5"/>
+          <path d="M2 12l10 5 10-5"/>
+        </svg>
+        <h1 class="text-xl font-semibold tracking-tighter font-heading">Maruti Physiotherapy Center│Physiotherapy Center in Rajkot</h1>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-primary font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:096649 48248" class="inline-flex items-center gap-2 px-4 py-2 border border-accent text-accent text-sm font-medium rounded-full hover:bg-accent/10 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 2v3"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 border border-secondary text-secondary text-sm font-medium rounded-full hover:bg-secondary/10 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 2v3"/>
+          </svg>
+          Book Visit
+        </a>
+      </div>
+    </div>
+    <!-- Mobile Hamburger -->
+    <button id="mobileMenuBtn" class="md:hidden p-2" aria-label="Open menu">
+      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 12l2-2m0 0l7-7 7 7M5 10l2-2m0 0l7-7 7 7M9 8l2-2m0 0l7-7 7 7"/>
+      </svg>
+    </button>
+  </header>
+
+  <!-- ============================= MOBILE DRAWER ============================= -->
+  <div id="mobileDrawer" class="fixed inset-0 z-40 hidden bg-white transform translate-x-full sm:translate-x-0 transition-transform duration-300">
+    <div class="flex flex-col h-full p-6 pt-12">
+      <button id="mobileCloseBtn" class="absolute top-4 right-4 text-slate-500 hover:text-primary transition-colors" aria-label="Close menu">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <nav class="flex flex-col gap-6">
+        <a href="index.html" class="text-slate-700 font-medium hover:text-accent transition-colors">Home</a>
+        <a href="about.html" class="text-slate-700 font-medium hover:text-accent transition-colors">About</a>
+        <a href="services.html" class="text-slate-700 font-medium hover:text-accent transition-colors">Services</a>
+        <a href="reviews.html" class="text-slate-700 font-medium hover:text-accent transition-colors">Reviews</a>
+        <a href="contact.html" class="text-accent font-medium">Contact</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-slate-200/30">
+        <p class="text-sm text-slate-500">Maruti Physiotherapy Center<br>
+        SF 22 SUVARNA BHOOMI COMPLEX NR SPEEDWELL PARTY PLOT CHOWK AMBIKA TOWNSHIP MAIN ROAD, Gujarat 360005</p>
+        <p class="mt-2 text-sm">
+          <a href="tel:096649 48248" class="text-accent hover:underline">096649 48248</a> |
+          <a href="https://wa.me/919664948248" class="text-accent hover:underline">WhatsApp</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================= CONTACT HERO ============================= -->
+  <section class="pt-32 md:pt-40 pb-20 bg-gradient-to-b from-slate-50 to-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center">
+        <p class="text-sm text-secondary uppercase tracking-wider mb-4">Contact & Booking</p>
+        <h1 class="text-4xl md:text-5xl font-bold tracking-tighter font-heading mb-3">Get in Touch</h1>
+        <p class="text-lg text-slate-600 max-w-2xl mx-auto">Restore movement, reclaim your life. Book your session today.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= QUICK ACTION CARDS ============================= -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- Click-to-Call Card -->
+        <a href="tel:096649 48248" class="group block rounded-2xl bg-slate-50 p-5 hover:bg-accent/5 transition-colors border border-slate-200">
+          <div class="flex items-center gap-3 mb-3">
+            <svg class="w-6 h-6 text-accent group-hover:text-primary transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 2v3"/>
+            </svg>
+            <div>
+              <p class="font-medium">Call Now</p>
+              <p class="text-xs text-slate-400">096649 48248</p>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400">Direct connection</p>
+        </a>
+
+        <!-- WhatsApp Card -->
+        <a href="https://wa.me/919664948248" class="group block rounded-2xl bg-slate-50 p-5 hover:bg-accent/5 transition-colors border border-slate-200">
+          <div class="flex items-center gap-3 mb-3">
+            <svg class="w-6 h-6 text-accent group-hover:text-primary transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 2v3"/>
+            </svg>
+            <div>
+              <p class="font-medium">WhatsApp</p>
+              <p class="text-xs text-slate-400">919664948248</p>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400">Quick inquiry</p>
+        </a>
+
+        <!-- Hours Card -->
+        <div class="group block rounded-2xl bg-slate-50 p-5 hover:bg-accent/5 transition-colors border border-slate-200">
+          <div class="flex items-center gap-3 mb-3">
+            <svg class="w-6 h-6 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <div>
+              <p class="font-medium">Hours</p>
+              <p class="text-xs text-slate-400">Mon - Sat: By Appointment</p>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400">Call for details</p>
+        </div>
+
+        <!-- Address Card -->
+        <div class="group block rounded-2xl bg-slate-50 p-5 hover:bg-accent/5 transition-colors border border-slate-200">
+          <div class="flex items-center gap-3 mb-3">
+            <svg class="w-6 h-6 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <path d="M21 10l-2.7-7.7a4.5 4.5 0 1 0-4.5 4.4L21 10z"/>
+            </svg>
+            <div>
+              <p class="font-medium">Address</p>
+              <p class="text-xs text-slate-400">SF 22 Suvarna Bhoomi Complex</p>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400">Ambika Township Main Road</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= GOOGLE MAPS ============================= -->
+  <section class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="rounded-2xl overflow-hidden bg-white shadow-lg shadow-slate-900/5">
+        <!-- Iframe -->
+        <iframe
+          class="w-full h-[450] sm:h-[550]"
+          src="https://maps.google.com/maps?q=Maruti%20Physiotherapy%20Center%E2%94%82Physiotherapy%20Center%20in%20Rajkot%20SF%2022%20SUVARNA%20BHOOMI%20COMPLEX%20NR%20SPEEDWELL%20PARTY%20PLOT%20CHOWK%20AMBIKA%20TOWNSHIP%20MAIN%20ROAD%2C%20Gujarat%20360005&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <!-- Open in Google Maps Link -->
+        <div class="p-4 border-t border-slate-200/30">
+          <div class="flex items-center gap-2">
+            <a href="https://www.google.com/maps/place/Maruti+Physiotherapy+Center%E2%94%82Physiotherapy+Center+in+Rajkot/data=!4m7!3m6!1s0x3959cb2dcb1f9821:0xa60feff884751f5!8m2!3d22.2653354!4d70.7624469!16s%2Fg%2F11mpd2kjyz" class="text-accent font-medium hover:underline" target="_blank" rel="noopener">
+              Open in Google Maps
+            </a>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= BOOKING / INQUIRY FORM ============================= -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Form Section -->
+        <div>
+          <h2 class="text-2xl font-bold font-heading mb-6">Book an Appointment</h2>
+          <form id="bookingForm" novalidate>
+            <div class="mb-4">
+              <label class="block text-sm font-medium mb-2" for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" required class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-accent focus:border-transparent transition-colors">
+            </div>
+            <div class="mb-4">
+              <label class="block text-sm font-medium mb-2" for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. 096649 48248" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-accent focus:border-transparent transition-colors">
+            </div>
+            <div class="mb-4">
+              <label class="block text-sm font-medium mb-2" for="service">Service</label>
+              <select id="service" name="service" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-accent focus:border-transparent transition-colors appearance-none">
+                <option value="">Select a service</option>
+                <option value="Manual Therapy">Manual Therapy</option>
+                <option value="Sports Rehabilitation">Sports Rehabilitation</option>
+                <option value="Posture Correction">Posture Correction</option>
+                <option value="Electrotherapy">Electrotherapy</option>
+                <option value="Pediatric Physiotherapy">Pediatric Physiotherapy</option>
+                <option value="Geriatric Care">Geriatric Care</option>
+              </select>
+            </div>
+            <div class="mb-4">
+              <label class="block text-sm font-medium mb-2" for="preferredTime">Preferred Date & Time</label>
+              <input type="datetime-local" id="preferredTime" name="preferredTime" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-accent focus:border-transparent transition-colors">
+            </div>
+            <div class="mb-6">
+              <label class="block text-sm font-medium mb-2" for="message">Message</label>
+              <textarea id="message" name="message" rows="3" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-accent focus:border-transparent resize-none transition-colors"></textarea>
+            </div>
+            <button type="submit" class="w-full py-3 px-6 rounded-2xl bg-accent text-white font-medium hover:bg-red-500 transition-colors">
+              Submit Request
+            </button>
+          </form>
+        </div>
+
+        <!-- Confirmation / Summary Section -->
+        <div id="confirmationSection" class="hidden">
+          <div class="p-6 rounded-2xl bg-slate-50 shadow-lg shadow-slate-900/5">
+            <h3 class="text-xl font-bold font-heading mb-4">Request Submitted</h3>
+            <div class="space-y-3">
+              <p><strong>Name:</strong> <span id="confirmName" class="font-medium"></span></p>
+              <p><strong>Phone:</strong> <span id="confirmPhone" class="font-medium"></span></p>
+              <p><strong>Service:</strong> <span id="confirmService" class="font-medium"></span></p>
+              <p><strong>Preferred Time:</strong> <span id="confirmTime" class="font-medium"></span></p>
+              <p><strong>Message:</strong> <span id="confirmMessage" class="text-slate-600"></span></p>
+            </div>
+            <p class="text-sm text-slate-500 mt-2">Our team will contact you shortly to confirm your appointment.</p>
+            <button id="closeConfirmation" class="mt-4 inline-flex items-center gap-2 px-4 py-2 border border-accent text-accent text-sm font-medium rounded-full hover:bg-accent/10 transition-all">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 6L6 18M6 6l12 12"/>
+              </svg>
+              Go Back
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= MICRO-INTERACTIONS & FLOATING WHATSAPP ============================= -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+
+    if (mobileMenuBtn && mobileDrawer) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileDrawer.classList.remove('translate-x-full');
+        mobileDrawer.classList.add('translate-x-0');
+      });
+    }
+
+    if (mobileCloseBtn && mobileDrawer) {
+      mobileCloseBtn.addEventListener('click', () => {
+        mobileDrawer.classList.add('translate-x-full');
+        mobileDrawer.classList.remove('translate-x-0');
+      });
+    }
+
+    // Close drawer on link click
+    const mobileLinks = mobileDrawer.querySelectorAll('nav a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.add('translate-x-full');
+        mobileDrawer.classList.remove('translate-x-0');
+      });
+    });
+
+    // Floating WhatsApp Button
+    const waDigits = '919664948248';
+    const waUrl = waDigits ? `https://wa.me/${waDigits}` : 'contact.html';
+    const waButton = document.createElement('a');
+    waButton.href = waUrl;
+    waButton.className = 'fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-green-600 p-3 hover:bg-green-700 transition-colors shadow-lg shadow-slate-900/5';
+    waButton.innerHTML = `
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="white" stroke="none">
+        <path d="M17.78 15.3a1.57 1.57 0 0 1-1.07 2.12L5.15 23.91a1.57 1.57 0 0 1-2.19-.85H3.5a1.57 1.57 0 0 1-1.57-1.57V5.25H11.25a1.57 1.57 0 0 1 1.57 1.57zM16.5 3.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/>
+      </svg>
+      Chat
+    `;
+    waButton.title = 'WhatsApp';
+    document.body.appendChild(waButton);
+
+    // IntersectionObserver Scroll Reveal
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    });
+
+    revealElements.forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      revealObserver.observe(el);
+    });
+
+    // Ensure elements visible by default if already in viewport
+    document.addEventListener('DOMContentLoaded', () => {
+      revealElements.forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight) {
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+        }
+      });
+    });
+
+    // Form Submission Handling
+    const bookingForm = document.getElementById('bookingForm');
+    const confirmationSection = document.getElementById('confirmationSection');
+
+    if (bookingForm) {
+      bookingForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(bookingForm);
+        const name = formData.get('fullName') || 'Valued Patient';
+        const phone = formData.get('phone') || '';
+        const service = formData.get('service') || 'Physiotherapy';
+        const preferredTime = formData.get('preferredTime') || '';
+        const message = formData.get('message') || '';
+
+        // Show confirmation
+        confirmationSection.classList.remove('hidden');
+        document.getElementById('confirmName').textContent = name;
+        document.getElementById('confirmPhone').textContent = phone ? phone : 'Not provided';
+        document.getElementById('confirmService').textContent = service;
+        document.getElementById('confirmTime').textContent = preferredTime ? new Date(preferredTime).toLocaleString() : 'Not specified';
+        document.getElementById('confirmMessage').textContent = message || 'No message';
+
+        // WhatsApp pre-filled link if phone exists
+        if (phone) {
+          const waPreFill = `https://wa.me/${phone.replace(/\s/g, '')}?text=Hello%2C%20I%27m%20interested%20in%20${encodeURIComponent(service)}%20service.%20Preferred%20time:%20${encodeURIComponent(preferredTime || '')}.%20Message:%20${encodeURIComponent(message || '')}`;
+          waButton.href = waPreFill;
+        }
+
+        // Scroll to confirmation
+        confirmationSection.scrollIntoView({ behavior: 'smooth' });
+      });
+    }
+
+    // Close confirmation
+    const closeConfirmation = document.getElementById('closeConfirmation');
+    if (closeConfirmation) {
+      closeConfirmation.addEventListener('click', () => {
+        confirmationSection.classList.add('hidden');
+      });
+    }
+  </script>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="bg-slate-900 text-slate-300 py-16 border-t border-slate-800/30">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-8 mb-8">
+        <!-- Brand Summary -->
+        <div>
+          <h3 class="text-xl font-bold font-heading mb-4">Maruti Physiotherapy Center</h3>
+          <p class="text-slate-400 text-sm">Dedicated to restoring movement and improving quality of life through personalized physiotherapy care.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-semibold mb-4">Quick Links</h4>
+          <nav class="space-y-2">
+            <a href="index.html" class="hover:text-accent transition-colors">Home</a>
+            <a href="about.html" class="hover:text-accent transition-colors">About</a>
+            <a href="services.html" class="hover:text-accent transition-colors">Services</a>
+            <a href="reviews.html" class="hover:text-accent transition-colors">Reviews</a>
+            <a href="contact.html" class="hover:text-accent transition-colors">Contact</a>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Address & Contact -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-6 border-t border-slate-800/20">
+        <div>
+          <p class="text-slate-500 text-sm mb-2">📍 Address</p>
+          <p class="text-slate-300 text-sm">SF 22 Suvarna Bhoomi Complex<br>
+          NR Speedwell Party Plot Chowk<br>
+          Ambika Township Main Road,<br>
+          Gujarat 360005</p>
+        </div>
+        <div>
+          <p class="text-slate-500 text-sm mb-2">📞 Contact</p>
+          <p class="text-slate-300 text-sm">
+            <a href="tel:096649 48248" class="hover:text-accent transition-colors">096649 48248</a><br>
+            <a href="https://wa.me/919664948248" class="hover:text-accent transition-colors">WhatsApp: 919664948248</a>
+          </p>
+        </div>
+        <div>
+          <p class="text-slate-500 text-sm mb-2">⏰ Hours</p>
+          <p class="text-slate-300 text-sm">Mon - Sat: By Appointment<br>
+          Call for Hours</p>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="mt-8 pt-8 border-t border-slate-800/20 text-center text-slate-500 text-sm">
+        <p>&copy; 2024 Maruti Physiotherapy Center. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

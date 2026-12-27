@@ -1,0 +1,48 @@
+{
+  "niche": "physiotherapy",
+  "tone": "trustworthy, healing, professional",
+  "tagline": "Restore movement, reclaim your life",
+  "primary_hex": "#1F2937",
+  "secondary_hex": "#64748B",
+  "accent_hex": "#EF4444",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "MP",
+  "services": [
+    {
+      "name": "Manual Therapy",
+      "short": "Hands-on techniques to reduce pain and improve joint mobility.",
+      "benefit": "Long-term pain relief and restored function"
+    },
+    {
+      "name": "Sports Rehabilitation",
+      "short": "Targeted recovery programs for athletes and active individuals.",
+      "benefit": "Safe return to peak performance levels"
+    },
+    {
+      "name": "Posture Correction",
+      "short": "Ergonomic assessment and corrective exercises for daily posture.",
+      "benefit": "Reduced neck and back strain from modern lifestyles"
+    },
+    {
+      "name": "Electrotherapy",
+      "short": "Use of electrical stimulation to accelerate tissue healing.",
+      "benefit": "Faster recovery from acute injuries and surgery"
+    },
+    {
+      "name": "Pediatric Physiotherapy",
+      "short": "Specialized care and developmental support for children.",
+      "benefit": "Optimal growth and movement milestones for children"
+    },
+    {
+      "name": "Geriatric Care",
+      "short": "Mobility and balance training to maintain independence in seniors.",
+      "benefit": "Improved stability and reduced fall risk"
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
